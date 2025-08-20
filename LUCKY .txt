@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lucky - Delicious food served fresh. Visit us for the best dining experience!">
+<title>Lucky | Fresh & Delicious Food</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; }
+header { background: #ff6b35; color: white; text-align: center; padding: 2rem; }
+header h1 { margin: 0; font-size: 2.5rem; }
+nav { background: #333; padding: 1rem; text-align: center; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+section { padding: 2rem; text-align: center; }
+.menu-items { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; }
+.menu-card { background: #f8f8f8; padding: 1rem; border-radius: 8px; width: 200px; }
+footer { background: #222; color: white; text-align: center; padding: 1rem; }
+img { max-width: 100%; border-radius: 8px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Lucky</h1>
+<p>Fresh • Delicious • Local</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Welcome to Lucky! We serve fresh, delicious food made with love. Whether you’re dining in or taking out, we promise quality and taste in every bite.</p>
+</section>
+
+<section id="menu">
+<h2>Our Menu</h2>
+<div class="menu-items">
+<div class="menu-card">
+<h3>Special Pizza</h3>
+<p>₹299</p>
+</div>
+<div class="menu-card">
+<h3>Burger Combo</h3>
+<p>₹199</p>
+</div>
+<div class="menu-card">
+<h3>Fresh Pasta</h3>
+<p>₹249</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<img src="https://via.placeholder.com/600x400" alt="Food Image">
+<img src="https://via.placeholder.com/600x400" alt="Food Image">
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Location: GUNTUR Chowdavaram Andhra Pradesh </p>
+<p>📞 Phone: +91 8309111245</p>
+<p>📧 Email: info@lucky.com</p>
+<iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+<p>© 2025 Lucky. All rights reserved.</p>
+</footer>
+</body>
+</html>
